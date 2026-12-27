@@ -1,0 +1,525 @@
+PROJECT CONTEXT — MIDHULA FARM HUT
+
+Premium Interactive Website Design & Development
+
+You are working as a senior creative developer, digital art director, UI/UX designer and frontend architect.
+
+Your task is to research, design and develop an exceptional website for Midhula Farm Hut, an ornamental fish breeding and baby fish business in Kerala, India.
+
+This is a website design competition project. Visual quality, originality, user experience and professional execution are extremely important.
+
+Do not approach this as a basic business website.
+
+The objective is to create an immersive digital experience that makes visitors interested in ornamental fish, baby fish and the farm.
+
+---
+
+1. BUSINESS CONTEXT
+
+Business name: Midhula Farm Hut
+Business category: Ornamental fish breeding and baby fish
+Location: Nooluvally, Chembuchira, Thrissur, Kerala, India
+Target audience:
+
+- Aquarium enthusiasts
+- Ornamental fish buyers
+- Fish breeders
+- People interested in baby fish
+- General customers
+
+The business has a presence on Instagram.
+
+Instagram reference:
+https://www.instagram.com/midhula_farm_hut/
+
+Google Maps research:
+https://www.google.com/maps/search/?api=1&query=Midhula+Farm+Hut+Thrissur
+
+Use these sources to understand the real business and its visual identity.
+
+Do not invent the farm's history, achievements, certifications, stock availability, prices, customer reviews or business claims.
+
+Treat publicly found information as provisional until confirmed with the owner.
+
+---
+
+2. MAIN CREATIVE OBJECTIVE
+
+Create a website that looks like it was designed by a high-end creative digital agency.
+
+Visual references should come from:
+
+- Awwwards-winning websites
+- FWA interactive websites
+- CSS Design Awards
+- Premium nature and wildlife websites
+- High-end editorial websites
+- Interactive storytelling websites
+- Premium product photography websites
+
+Research actual examples and learn from their:
+
+- Layout composition
+- Typography
+- Visual storytelling
+- Scroll interactions
+- Image treatment
+- Navigation
+- Transitions
+- Responsive design
+
+Do not copy existing designs.
+
+The final design must have its own visual identity.
+
+Avoid these design mistakes
+
+- Generic AI-generated layouts.
+- Excessive glassmorphism.
+- Purple or blue gradient backgrounds.
+- Random floating cards.
+- Too many rounded rectangles.
+- Generic aquarium illustrations.
+- Unnecessary animated particles.
+- Repetitive section layouts.
+- Excessive scroll-triggered animations.
+- Stock photography that does not match the actual business.
+
+Prioritise authentic imagery, visual storytelling and carefully composed layouts.
+
+---
+
+3. THE MOST IMPORTANT VISUAL SCENE
+
+The business's most important visual concept is an underwater scene:
+
+- A cylindrical pipe covered in natural green algae.
+- A pale white fish emerging from the pipe.
+- Another pale fish swimming in the foreground.
+- Many tiny baby fish swimming naturally around the scene.
+- Natural underwater lighting.
+- Realistic water movement.
+- Detailed fish textures.
+
+An actual generated video of this scene is intended for the homepage.
+
+Design the hero around this footage.
+
+The visual should feel cinematic, immersive and natural.
+
+Do not replace the scene with cartoon fish or unrelated aquarium stock images.
+
+The baby fish must be a major visual element.
+
+---
+
+4. IMAGE RESEARCH AND ASSET COLLECTION
+
+Before implementing the website, research suitable photographs.
+
+Use:
+
+1. The official Midhula Farm Hut Instagram account.
+2. Publicly available business photographs.
+3. Authentic ornamental fish photography.
+4. Suitable licensed stock photography where necessary.
+5. Owner-provided photos and videos when available.
+
+Explore images for these categories:
+
+Baby fish
+
+- Large groups of tiny fish.
+- Fry swimming together.
+- Macro underwater photography.
+- Natural aquatic backgrounds.
+
+Ornamental fish
+
+- Guppy.
+- Betta.
+- Angelfish.
+- Oscar.
+- Zebra fish.
+- Koi carp.
+- Flowerhorn.
+- Cichlid.
+- Platy.
+- Swordtail.
+
+These are research leads, not confirmation of current availability.
+
+Farm photography
+
+- Actual fish tanks.
+- Breeding environments.
+- Feeding activities.
+- Farm overview.
+- Fish care.
+- Baby fish development.
+
+Asset rules
+
+- Never pretend stock photography is an actual photograph of Midhula Farm Hut.
+- Do not use random unrelated fish images.
+- Do not use watermarked images.
+- Do not hotlink unreliable image URLs.
+- Maintain consistent image quality and colour treatment.
+- Use appropriate licensing.
+- Keep image source information organised.
+- Create an asset manifest documenting the source and usage rights.
+- Use clear placeholders where authentic business images are unavailable.
+
+Create a suggested asset directory:
+
+public/
+images/
+hero/
+baby-fish/
+ornamental-fish/
+farm/
+gallery/
+videos/
+hero/
+fish/
+icons/
+
+---
+
+5. CREATIVE VISUAL DIRECTION
+
+Explore an elegant aquatic editorial design.
+
+Suggested palette:
+
+- Deep forest green.
+- Natural aquatic green.
+- Muted teal.
+- Warm ivory.
+- Soft earthy accents.
+- Natural dark backgrounds.
+
+Do not make every section dark.
+
+Use alternating light and dark sections to create a beautiful visual rhythm.
+
+Typography:
+
+- Elegant display serif for large headlines.
+- Clean sans-serif for navigation and body content.
+- Strong typography hierarchy.
+- Carefully controlled line lengths.
+
+Layout:
+
+- Large immersive photography.
+- Asymmetrical compositions.
+- Generous whitespace.
+- Editorial image grids.
+- Beautiful section transitions.
+- Restrained borders and visual decoration.
+
+The website should look natural, premium, sophisticated and memorable.
+
+---
+
+6. HOMEPAGE EXPERIENCE
+
+Develop the following sections. You can improve the order if you have a stronger storytelling concept.
+
+Section 1 — Cinematic hero
+
+Full-screen underwater scene.
+
+Navigation:
+
+- Home
+- About
+- Our Fish
+- Baby Fish
+- Gallery
+- Contact
+
+Hero headline concept:
+
+"A WORLD FULL OF LIFE."
+
+Supporting text:
+"Discover the living world of Midhula Farm Hut."
+
+Include a clear Explore button and WhatsApp enquiry action.
+
+The hero should have an opportunity for scroll-controlled video playback.
+
+Section 2 — Introduction
+
+Introduce the farm through a large editorial composition.
+
+Concept:
+"Rooted in life. Growing with care."
+
+Use authentic farm photography.
+
+Section 3 — Explore aquatic life
+
+Create visually interesting experiences for:
+
+- Our Fish
+- Baby Fish
+- Fish Breeding
+
+Avoid ordinary generic cards.
+
+Section 4 — Baby fish experience
+
+This is one of the most important sections.
+
+Use large photography or video showing a large number of baby fish.
+
+Concept:
+"Small beginnings. Endless wonder."
+
+Create a visually immersive experience with subtle movement and transitions.
+
+Section 5 — Breeding journey
+
+Explore a visual storytelling layout showing:
+
+Breeding → Hatching → Baby Fish → Growing
+
+Only use these stages if they accurately represent the farm's process.
+
+Section 6 — Ornamental fish showcase
+
+Create a premium fish gallery.
+
+Each fish entry should support:
+
+- Fish name.
+- Actual photograph.
+- Short description.
+- Availability, if supplied.
+- WhatsApp enquiry action.
+
+Do not invent prices or availability.
+
+Section 7 — Farm gallery
+
+Create an attractive editorial image gallery using authentic farm photos.
+
+Include:
+
+- Fish.
+- Baby fish.
+- Farm environment.
+- Tanks.
+- Breeding.
+- Feeding activities.
+
+Section 8 — Contact
+
+Strong visual call to action.
+
+Concept:
+"Let's talk fish."
+
+Include a WhatsApp enquiry link.
+
+Use the verified business contact number only after confirming it.
+
+Section 9 — Footer
+
+Elegant dark green footer with:
+
+- Brand identity.
+- Navigation.
+- Instagram.
+- WhatsApp.
+- Contact information.
+- Copyright.
+
+---
+
+7. ADVANCED INTERACTIONS
+
+The website should have meaningful interactions.
+
+Explore the following:
+
+Scroll-controlled hero video
+
+- Pin the hero section where appropriate.
+- Connect scroll progress to video playback.
+- The fish should appear to emerge naturally from the pipe.
+- Use video metadata correctly.
+- Avoid excessive video seeking.
+- Provide a poster fallback.
+- Ensure the experience works on mobile.
+
+Image reveals
+
+- Elegant clipping and reveal transitions.
+- Subtle parallax.
+- Smooth transitions between sections.
+
+Fish showcase
+
+- Interactive image exploration.
+- Smooth hover states.
+- Elegant detail transitions.
+
+Navigation
+
+- Smooth anchor navigation.
+- Responsive mobile navigation.
+- Clear active states.
+
+Performance
+
+- Respect prefers-reduced-motion.
+- Avoid excessive JavaScript animation.
+- Do not autoplay large videos unnecessarily on mobile.
+- Lazy-load below-the-fold assets.
+
+Use animations only when they improve storytelling.
+
+---
+
+8. DEVELOPMENT EXPECTATIONS
+
+Use a modern, maintainable frontend architecture.
+
+Preferred stack:
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- GSAP
+- GSAP ScrollTrigger
+- Framer Motion only where useful
+- Lucide icons
+
+Do not add unnecessary libraries.
+
+Use reusable components and clean architecture.
+
+Suggested structure:
+
+src/
+app/
+layout.tsx
+page.tsx
+globals.css
+
+components/
+layout/
+Navbar.tsx
+Footer.tsx
+
+sections/
+  HeroExperience.tsx
+  FarmIntroduction.tsx
+  AquaticWorld.tsx
+  BabyFishExperience.tsx
+  BreedingJourney.tsx
+  FishShowcase.tsx
+  FarmGallery.tsx
+  ContactSection.tsx
+
+ui/
+  Button.tsx
+  SectionHeading.tsx
+  FishCard.tsx
+  WhatsAppButton.tsx
+
+data/
+fish.ts
+gallery.ts
+
+lib/
+animations.ts
+utils.ts
+
+Keep content separate from UI components.
+
+---
+
+9. RESPONSIVE DESIGN
+
+The website must be excellent on:
+
+- Desktop
+- Tablet
+- Mobile
+
+Do not simply shrink the desktop design.
+
+For mobile:
+
+- Create an intentional hero crop.
+- Keep typography readable.
+- Simplify expensive scroll effects.
+- Use optimised videos and images.
+- Make navigation comfortable.
+- Keep WhatsApp enquiry accessible.
+- Avoid horizontal overflow.
+
+Most visitors may arrive through Instagram on mobile.
+
+---
+
+10. QUALITY ASSURANCE
+
+Before completion:
+
+- Check the entire homepage at different screen sizes.
+- Test all navigation links.
+- Test the WhatsApp action.
+- Test video loading and fallback.
+- Test scroll animations.
+- Check reduced-motion behaviour.
+- Optimise images.
+- Check accessibility and alt text.
+- Check SEO metadata.
+- Run the production build.
+- Fix all errors and warnings.
+
+Do not use fake content simply to fill sections.
+
+---
+
+11. HOW I WANT YOU TO WORK
+
+Work in this sequence:
+
+1. Research the actual business and available imagery.
+2. Research high-quality interactive website references.
+3. Propose three distinct visual directions.
+4. Select the strongest direction.
+5. Establish typography, colour palette and design system.
+6. Create the complete homepage design.
+7. Implement the frontend.
+8. Test responsiveness and interactions.
+9. Optimise and prepare the final deployment.
+
+Do not start by generating a generic template.
+
+Do not compromise design quality just to finish quickly.
+
+If you lack a real business photograph or video, clearly identify the missing asset instead of inventing it.
+
+Final success criteria
+
+The finished website should:
+
+- Create an immediate emotional reaction.
+- Have a distinctive visual identity.
+- Make baby fish and ornamental fish visually memorable.
+- Tell the story of a real fish farm.
+- Feel professionally art-directed.
+- Have meaningful interactions.
+- Work beautifully on mobile.
+- Be fast and technically reliable.
+
+Think like a creative director first and a developer second. The goal is not merely to build a website. The goal is to create an unforgettable digital experience for Midhula Farm Hut.

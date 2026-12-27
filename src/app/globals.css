@@ -1,0 +1,157 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #07261c;
+    scrollbar-width: thin;
+    scrollbar-color: #83cc2a #041812;
+  }
+
+  body {
+    background-color: #f7f3ea;
+    color: #0d261c;
+    overflow-x: hidden;
+    font-feature-settings: 'kern' 1, 'liga' 1;
+  }
+
+  /* Custom Aquatic Forest-to-Lime Scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #041812;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #1a6b58 0%, #83cc2a 55%, #a4e84e 100%);
+    border-radius: 9999px;
+    border: 2px solid #041812;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #268771 0%, #a4e84e 55%, #bdf272 100%);
+  }
+
+  ::selection {
+    background-color: #83cc2a;
+    color: #041812;
+  }
+}
+
+@keyframes caustic-drift {
+  0% {
+    transform: translate3d(-2%, -1%, 0) scale(1);
+    opacity: 0.24;
+  }
+  50% {
+    transform: translate3d(2%, 1.5%, 0) scale(1.06);
+    opacity: 0.36;
+  }
+  100% {
+    transform: translate3d(-2%, -1%, 0) scale(1);
+    opacity: 0.24;
+  }
+}
+
+@keyframes slow-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+@keyframes subtle-pulse-ring {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(1.25);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.25);
+    opacity: 0;
+  }
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-caustic,
+  .animate-float-slow,
+  .animate-marquee,
+  .animate-pulse-ring {
+    animation: none !important;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .organic-farm-frame {
+    border-radius: 52% 48% 44% 56% / 44% 52% 48% 56%;
+  }
+
+  .organic-panorama-frame {
+    border-radius: 2.25rem 3.75rem 2.25rem 3.25rem / 2.75rem 2.25rem 3.25rem 2.25rem;
+  }
+
+  .animate-caustic {
+    animation: caustic-drift 14s ease-in-out infinite;
+    will-change: transform, opacity;
+  }
+
+  .animate-float-slow {
+    animation: slow-float 6s ease-in-out infinite;
+    will-change: transform;
+  }
+
+  .animate-marquee {
+    animation: marquee-scroll 34s linear infinite;
+    will-change: transform;
+  }
+
+  .animate-marquee:hover {
+    animation-play-state: paused;
+  }
+
+  .animate-pulse-ring {
+    animation: subtle-pulse-ring 2.6s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+  }
+
+  .caustic-overlay {
+    background:
+      radial-gradient(60% 45% at 24% 30%, rgba(164, 232, 78, 0.14) 0%, transparent 70%),
+      radial-gradient(50% 50% at 78% 68%, rgba(38, 135, 113, 0.22) 0%, transparent 72%);
+  }
+
+  .editorial-hairline-dark {
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(164, 232, 78, 0.35) 50%, rgba(255, 255, 255, 0) 100%);
+  }
+
+  .editorial-hairline-light {
+    background: linear-gradient(90deg, rgba(13, 38, 28, 0) 0%, rgba(13, 38, 28, 0.18) 50%, rgba(13, 38, 28, 0) 100%);
+  }
+}
