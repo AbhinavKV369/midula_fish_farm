@@ -69,6 +69,18 @@ export default function SiteLoader() {
     }
   }, [])
 
+  useEffect(() => {
+    if (done || exiting) return
+    const prevHtmlOverflow = document.documentElement.style.overflow
+    const prevBodyOverflow = document.body.style.overflow
+    document.documentElement.style.overflow = 'hidden'
+    document.body.style.overflow = 'hidden'
+    return () => {
+      document.documentElement.style.overflow = prevHtmlOverflow
+      document.body.style.overflow = prevBodyOverflow
+    }
+  }, [done, exiting])
+
   if (done) return null
 
   const dashOffset = RING_CIRCUMFERENCE * (1 - progress / 100)
