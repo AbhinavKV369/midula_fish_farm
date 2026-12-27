@@ -5,6 +5,8 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    overscroll-behavior-y: none;
     background-color: #07261c;
     scrollbar-width: thin;
     scrollbar-color: #83cc2a #041812;
