@@ -1,6 +1,6 @@
 export const FARM_INFO = {
   name: 'Midhula Farm Hut',
-  tagline: 'Find Your Need. Feel the Reality. — Ornamental and edible fishes at affordable prices in retail and wholesale.',
+  tagline: 'Find Your Need. Feel the Reality. — Ornamental and edible fish for home tanks and aquarium shops, bred right here in Thrissur.',
   shortLocation: 'Nooluvally, Chembuchira, Thrissur, Kerala',
   fullAddress: 'Nooluvally, Mupliyam – Chembuchira Road, Chembuchira, Thrissur, Kerala 680684, India',
   phoneDisplay: '+91 81291 20437',
@@ -33,8 +33,8 @@ export const BREEDING_STAGES = [
     shortTitle: '1. Breeding',
     image: '/images/real-farm/mfh-guppy-red-foliage.jpg',
     summary:
-      'Careful pairing of healthy parent stock in clean, calm breeding tanks suited to each species.',
-    detail: 'Selected broodstock conditioned with balanced nutrition and steady water parameters.',
+      'We pair healthy parent fish in separate, quiet tanks matched to each variety.',
+    detail: 'Breeders are fed a steady mix of live and dry feed so they stay active and ready to spawn.',
   },
   {
     step: '02',
@@ -42,8 +42,8 @@ export const BREEDING_STAGES = [
     shortTitle: '2. Hatching',
     image: '/images/real-farm/mfh-outdoor-tanks.jpg',
     summary:
-      'Close observation through spawning and egg incubation with gentle aeration and clean water.',
-    detail: 'Protected environment helping eggs develop cleanly with minimal disturbance.',
+      'Eggs are kept in clean water with mild airflow and checked every day.',
+    detail: 'Separating them from adult fish keeps the batch safe and gives you healthier fry.',
   },
   {
     step: '03',
@@ -51,8 +51,8 @@ export const BREEDING_STAGES = [
     shortTitle: '3. Fry Development',
     image: '/images/real-farm/mfh-fry-school-cichlid.jpg',
     summary:
-      'Nurturing newly hatched baby fish with live artemia feeds and dedicated nursery tanks.',
-    detail: 'Structured early feeding and gentle tank maintenance for active, resilient fry.',
+      'Baby fish start on freshly hatched artemia and grow out in dedicated nursery tubs.',
+    detail: 'Regular feeding and partial water changes help them grow fast with strong color.',
   },
   {
     step: '04',
@@ -60,8 +60,8 @@ export const BREEDING_STAGES = [
     shortTitle: '4. Fish Availability',
     image: '/images/real-farm/mfh-platinum-guppy.jpg',
     summary:
-      'Healthy, well-colored juvenile and mature fish ready for enquiry directly with the farm.',
-    detail: 'Reach out on WhatsApp to check current batches and seasonal varieties.',
+      'Once they reach the right size and color, batches are open for farm pickup or courier.',
+    detail: 'Message us on WhatsApp for today’s stock, sizes, and retail or wholesale rates.',
   },
 ] as const
 
@@ -69,9 +69,9 @@ export const AQUATIC_PILLARS = [
   {
     index: '01',
     title: 'Our Fish',
-    subtitle: 'Ornamental Varieties',
+    subtitle: '16 Varieties in Stock',
     description:
-      'Graceful angelfish, vibrant guppies, flowing bettas, schooling tetras, and peaceful community favorites.',
+      'Guppies, platies, swordtails, angelfish, bettas, cichlids, shrimp, and crayfish — bred for everyday home tanks.',
     image: '/images/real-farm/mfh-guppy-red-foliage.jpg',
     href: '#fish',
     cta: 'Browse varieties',
@@ -79,32 +79,32 @@ export const AQUATIC_PILLARS = [
   {
     index: '02',
     title: 'Baby Fish',
-    subtitle: 'Fry & Early Growth',
+    subtitle: 'Fry & Grow-out',
     description:
-      'Active schools of home-bred fry raised on careful live nutrition from day one in dedicated nursery tanks.',
+      'Home-bred fry raised on live artemia from day one inside clean, separate nursery tanks.',
     image: '/images/real-farm/mfh-fry-school-cichlid.jpg',
     href: '#baby-fish',
-    cta: 'Explore baby fish',
+    cta: 'See nursery care',
   },
   {
     index: '03',
     title: 'Fish Breeding',
-    subtitle: 'Farm Care & Guidance',
+    subtitle: 'How We Do It',
     description:
-      'Hands-on Thrissur farm practices spanning conditioning, hatching, artemia care, and tank readiness.',
+      'Real Thrissur farm setup covering pairing, hatching, live feeding, and packing for long trips.',
     image: '/images/real-farm/mfh-outdoor-tanks.jpg',
     href: '#breeding',
-    cta: 'See the journey',
+    cta: 'View the 4 steps',
   },
 ] as const
 
 export const SHIPPING_INFO = {
-  availability: 'Pan-India Courier Delivery',
-  coverage: 'Live fish and live aquatic plants shipped to out-of-state cities including Hyderabad and across India',
-  packaging: 'Secure packaging with oxygen and temperature control for safe transit',
-  doaPolicy: 'Clear DOA (Dead on Arrival) terms - contact immediately upon delivery for any issues',
-  transitNote: 'Courier delays may occur; we recommend choosing express shipping for live animals',
-  tracking: 'Tracking provided for all shipments',
+  availability: 'All-India Courier Shipping',
+  coverage: 'We ship live fish and aquatic plants across Kerala and to cities across India, including Hyderabad and Bangalore.',
+  packaging: 'Double-bagged with pure oxygen and insulated packing for safe travel.',
+  doaPolicy: 'DOA (Dead on Arrival) cover — send an unboxing video right on delivery if there is any issue.',
+  transitNote: 'For live fish, we always suggest express courier to avoid transit delays.',
+  tracking: 'Courier tracking number shared right after dispatch',
 } as const
 
 export const TESTIMONIALS = [
@@ -113,24 +113,24 @@ export const TESTIMONIALS = [
     platform: 'Google Maps',
     rating: 4.7,
     totalReviews: 120,
-    highlight: 'Excellent fish quality and polite communication',
-    quote: 'Healthy fish, great packaging, and very helpful breeding guidance from Midhun.',
+    highlight: 'Trusted local breeder in Thrissur',
+    quote: 'Healthy fish, good packing, and Midhun replies clearly to all care questions.',
   },
   {
     id: 'justdial',
     platform: 'Justdial',
     rating: 5.0,
     totalReviews: 121,
-    highlight: 'Perfect 5-star rating across all reviews',
-    quote: 'Best fish farm in Thrissur! Affordable prices and amazing variety of guppies and ornamental fish.',
+    highlight: '5.0 rating from 121 customers',
+    quote: 'Good farm in Thrissur. Reasonable rates and strong variety of guppies and ornamental fish.',
   },
   {
     id: 'facebook',
     platform: 'Facebook',
     rating: 100,
     totalReviews: 6,
-    highlight: '100% recommendation rate',
-    quote: 'Received my order in Hyderabad - fish arrived healthy and active. Highly recommend Midhula Farm Hut!',
+    highlight: '100% recommend',
+    quote: 'Ordered to Hyderabad — every fish reached active and healthy. Worth buying from Midhula Farm Hut.',
   },
 ] as const
 
@@ -138,7 +138,7 @@ export const SOCIAL_METRICS = {
   youtube: {
     subscribers: '91.2K+',
     videos: '715+',
-    content: 'Breeding tutorials, farm updates, and care guides in Malayalam',
+    content: 'Breeding tips, farm tours, and real fish care videos in Malayalam',
   },
   instagram: {
     followers: '28.7K+',

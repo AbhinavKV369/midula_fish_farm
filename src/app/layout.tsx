@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Playfair_Display, Plus_Jakarta_Sans } from 'next/font/google'
+import SiteLoader from '@/components/ui/SiteLoader'
 import './globals.css'
 
 const playfair = Playfair_Display({
@@ -56,6 +57,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${playfair.variable} ${jakarta.variable}`}>
       <body className="font-sans antialiased bg-cream-50 text-ink-900">
+        <SiteLoader />
         {children}
       </body>
     </html>
