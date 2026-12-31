@@ -9,12 +9,9 @@ import { buildWhatsAppUrl, cn } from '@/lib/utils'
 
 const NAV_LINKS = [
   { id: 'about', label: 'The Farm', href: '#about' },
-  { id: 'explore', label: 'Ecosystem', href: '#explore' },
   { id: 'fish', label: 'Our Fish', href: '#fish', hasDropdown: true },
-  { id: 'baby-fish', label: 'Fry Nursery', href: '#baby-fish' },
-  { id: 'breeding', label: 'Breeding', href: '#breeding' },
   { id: 'gallery', label: 'Gallery', href: '#gallery' },
-  { id: 'why-us', label: 'Trust & Shipping', href: '#why-us' },
+  { id: 'why-us', label: 'Shipping', href: '#why-us' },
 ]
 
 export default function Navbar() {
