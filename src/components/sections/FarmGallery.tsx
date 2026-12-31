@@ -46,7 +46,7 @@ export default function FarmGallery() {
       category === 'All'
         ? GALLERY_ITEMS
         : GALLERY_ITEMS.filter((item) => item.category === category)
-    return category === 'All' && !showAll ? base.slice(0, 6) : base
+    return category === 'All' && !showAll ? base.slice(0, 8) : base
   }, [category, showAll])
 
   const stepLightbox = useCallback(
@@ -139,54 +139,48 @@ export default function FarmGallery() {
           </div>
         </div>
 
-        {/* Staggered Editorial Masonry Grid */}
+        {/* 4-Column Responsive Gallery Grid */}
         <div
           data-reveal
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-5"
         >
-          {items.map((item, idx) => {
-            const tall = idx % 3 === 0
-            return (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => setLightboxIdx(idx)}
-                className={cn(
-                  'group relative w-full overflow-hidden rounded-3xl bg-forest-950 text-left border border-ink-900/10 shadow-[0_14px_34px_rgba(7,38,28,0.08)] focus:outline-none focus-visible:ring-2 focus-visible:ring-lime-500',
-                  tall ? 'aspect-[4/4.6] sm:aspect-[4/4.4]' : 'aspect-[4/3.6] sm:aspect-[4/4.4]'
-                )}
-              >
-                <SmartImage
-                  src={item.image}
-                  alt={item.title}
-                  fill
-                  sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 31vw"
-                  className="object-cover transition-all duration-700 ease-out group-hover:scale-108"
-                />
-                <div
-                  aria-hidden="true"
-                  className="absolute inset-0 bg-gradient-to-t from-forest-950/90 via-forest-950/15 to-transparent opacity-85 group-hover:opacity-95 transition-opacity"
-                />
-                <span className="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-white flex items-center justify-center opacity-0 scale-90 group-hover:opacity-100 group-hover:scale-100 transition-all duration-300">
-                  <Maximize2 size={15} />
+          {items.map((item, idx) => (
+            <button
+              key={item.id}
+              type="button"
+              onClick={() => setLightboxIdx(idx)}
+              className="group relative w-full aspect-[4/4.2] overflow-hidden rounded-2xl bg-forest-950 text-left border border-ink-900/10 shadow-[0_12px_28px_rgba(7,38,28,0.08)] focus:outline-none focus-visible:ring-2 focus-visible:ring-lime-500"
+            >
+              <SmartImage
+                src={item.image}
+                alt={item.title}
+                fill
+                sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 24vw"
+                className="object-cover transition-all duration-700 ease-out group-hover:scale-108"
+              />
+              <div
+                aria-hidden="true"
+                className="absolute inset-0 bg-gradient-to-t from-forest-950/90 via-forest-950/15 to-transparent opacity-85 group-hover:opacity-95 transition-opacity"
+              />
+              <span className="absolute top-3.5 right-3.5 w-8 h-8 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-white flex items-center justify-center opacity-0 scale-90 group-hover:opacity-100 group-hover:scale-100 transition-all duration-300">
+                <Maximize2 size={14} />
+              </span>
+              <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5">
+                <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-lime-300">
+                  {item.category}
                 </span>
-                <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
-                  <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-lime-300">
-                    {item.category}
-                  </span>
-                  <h3 className="mt-1 font-serif text-2xl font-semibold text-white">
-                    {item.title}
-                  </h3>
-                  <p className="mt-1 text-xs text-cream-100/80 line-clamp-2">
-                    {item.caption}
-                  </p>
-                </div>
-              </button>
-            )
-          })}
+                <h3 className="mt-1 font-serif text-lg xl:text-xl font-semibold text-white leading-snug">
+                  {item.title}
+                </h3>
+                <p className="mt-1 text-xs text-cream-100/80 line-clamp-2">
+                  {item.caption}
+                </p>
+              </div>
+            </button>
+          ))}
         </div>
 
-        {category === 'All' && GALLERY_ITEMS.length > 6 && (
+        {category === 'All' && GALLERY_ITEMS.length > 8 && (
           <div data-reveal className="mt-10 flex justify-center">
             <button
               type="button"
