@@ -94,7 +94,7 @@ export default function FarmGallery() {
     <section
       id="gallery"
       ref={sectionRef}
-      className="relative bg-cream-50 text-ink-900 py-20 sm:py-28 lg:py-32"
+      className="relative bg-cream-50 text-ink-900 py-12 sm:py-16 lg:py-20"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div

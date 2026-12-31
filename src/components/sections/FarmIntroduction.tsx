@@ -40,7 +40,7 @@ export default function FarmIntroduction() {
     <section
       id="about"
       ref={sectionRef}
-      className="relative bg-cream-50 text-ink-900 py-20 sm:py-28 lg:py-32 overflow-hidden"
+      className="relative bg-cream-50 text-ink-900 py-12 sm:py-16 lg:py-20 overflow-hidden"
     >
       {/* Delicate ambient leaf glow */}
       <div

@@ -54,7 +54,7 @@ export default function BabyFishExperience() {
     <section
       id="baby-fish"
       ref={sectionRef}
-      className="relative bg-ivory-50 text-ink-900 py-20 sm:py-28 lg:py-32 overflow-hidden"
+      className="relative bg-ivory-50 text-ink-900 py-12 sm:py-16 lg:py-20 overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">

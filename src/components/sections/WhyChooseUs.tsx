@@ -70,7 +70,7 @@ export default function WhyChooseUs() {
     <section
       id="why-us"
       ref={sectionRef}
-      className="relative bg-aquatic-950 text-white py-20 sm:py-28 lg:py-32 overflow-hidden"
+      className="relative bg-aquatic-950 text-white py-12 sm:py-16 lg:py-20 overflow-hidden"
     >
       <div
         aria-hidden="true"
