@@ -1,6 +1,6 @@
 'use client'
 
-import Image from 'next/image'
+import SmartImage from '@/components/ui/SmartImage'
 import { useEffect, useRef, useState } from 'react'
 import {
   Award,
@@ -199,7 +199,7 @@ export default function WhyChooseUs() {
               data-curtain
               className="relative aspect-[4/4.2] w-full rounded-3xl overflow-hidden border border-white/15 shadow-[0_32px_70px_rgba(4,24,18,0.65)]"
             >
-              <Image
+              <SmartImage
                 src="/images/real-farm/mfh-red-jewel-pair.jpg"
                 alt="Vibrant Red Jewel Cichlid pair raised at Midhula Farm Hut, Thrissur"
                 fill
@@ -214,7 +214,7 @@ export default function WhyChooseUs() {
               {/* Verified Breeder Emblem Stamp */}
               <div className="absolute top-4 right-4 z-10 flex items-center gap-2.5 rounded-full bg-forest-950/85 backdrop-blur-md border border-white/20 pl-1.5 pr-3.5 py-1 shadow-lg">
                 <div className="relative w-6 h-6 rounded-full overflow-hidden border border-white/20 ring-1 ring-lime-400/50 shrink-0">
-                  <Image
+                  <SmartImage
                     src="/images/logo/midhula-farm-hut-logo.jpg"
                     alt="Midhula Farm Hut Seal"
                     fill

@@ -1,6 +1,6 @@
 'use client'
 
-import Image from 'next/image'
+import SmartImage from '@/components/ui/SmartImage'
 import { useEffect, useRef } from 'react'
 import { ArrowRight, Check } from 'lucide-react'
 import {
@@ -64,7 +64,7 @@ export default function BabyFishExperience() {
               data-curtain
               className="relative aspect-[16/10] w-full overflow-hidden organic-panorama-frame shadow-[0_32px_70px_rgba(7,38,28,0.16)] border border-forest-900/10"
             >
-              <Image
+              <SmartImage
                 src="/images/real-farm/mfh-fry-school-cichlid.jpg"
                 alt="Golden parent cichlid guarding an active school of baby fry in a planted tank"
                 fill
@@ -90,7 +90,7 @@ export default function BabyFishExperience() {
               data-parallax="-28"
               className="hidden sm:block absolute -bottom-8 -right-4 lg:-right-6 w-48 lg:w-56 aspect-[4/3] rounded-2xl overflow-hidden border-4 border-ivory-50 shadow-[0_22px_50px_rgba(7,38,28,0.22)]"
             >
-              <Image
+              <SmartImage
                 src="/images/real-farm/mfh-platinum-guppy.jpg"
                 alt="Close-up of a Platinum Dumbo Guppy bred at Midhula Farm Hut"
                 fill

@@ -94,6 +94,15 @@
   }
 }
 
+@keyframes shimmer-sweep {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -102,12 +111,24 @@
   .animate-caustic,
   .animate-float-slow,
   .animate-marquee,
-  .animate-pulse-ring {
+  .animate-pulse-ring,
+  .img-shimmer {
     animation: none !important;
   }
 }
 
 @layer utilities {
+  .img-shimmer {
+    background: linear-gradient(
+      90deg,
+      #072219 0%,
+      #0e382b 45%,
+      #144936 55%,
+      #072219 100%
+    );
+    background-size: 200% 100%;
+    animation: shimmer-sweep 1.6s ease-in-out infinite;
+  }
   .text-balance {
     text-wrap: balance;
   }

@@ -1,6 +1,6 @@
 'use client'
 
-import Image from 'next/image'
+import SmartImage from '@/components/ui/SmartImage'
 import { useEffect, useRef, useState } from 'react'
 import { ArrowUpRight } from 'lucide-react'
 import SectionHeading from '@/components/ui/SectionHeading'
@@ -79,13 +79,13 @@ export default function AquaticWorld() {
                     : 'lg:flex-1 border-white/12 opacity-90 hover:opacity-100'
                 )}
               >
-                <Image
+                <SmartImage
                   src={pillar.image}
                   alt={pillar.title}
                   fill
                   sizes="(max-width: 1024px) 100vw, 42vw"
                   className={cn(
-                    'object-cover transition-transform duration-700',
+                    'object-cover transition-all duration-700',
                     isActive ? 'scale-105' : 'scale-100 group-hover:scale-105'
                   )}
                 />

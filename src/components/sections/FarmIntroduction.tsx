@@ -1,6 +1,6 @@
 'use client'
 
-import Image from 'next/image'
+import SmartImage from '@/components/ui/SmartImage'
 import { useEffect, useRef } from 'react'
 import { ArrowUpRight, CheckCircle2, MapPin, ShieldCheck, Truck } from 'lucide-react'
 import { FARM_INFO, SOCIAL_METRICS } from '@/data/farm'
@@ -164,7 +164,7 @@ export default function FarmIntroduction() {
                 data-curtain
                 className="relative aspect-[4/4.3] w-full max-w-lg mx-auto overflow-hidden organic-farm-frame shadow-[0_32px_70px_rgba(7,38,28,0.16)] border border-forest-900/10"
               >
-                <Image
+                <SmartImage
                   src="/images/real-farm/mfh-outdoor-tanks.jpg"
                   alt="Authentic outdoor greenhouse breeding tanks and tubs at Midhula Farm Hut, Thrissur"
                   fill
@@ -183,7 +183,7 @@ export default function FarmIntroduction() {
                 className="absolute -top-4 -right-2 sm:-right-4 rounded-2xl bg-forest-950/95 backdrop-blur-md p-3 text-white border border-white/15 shadow-2xl flex items-center gap-3 z-10"
               >
                 <div className="relative w-12 h-12 rounded-full overflow-hidden border border-white/20 ring-2 ring-lime-400/60 shrink-0">
-                  <Image
+                  <SmartImage
                     src="/images/logo/midhula-farm-hut-logo.jpg"
                     alt="Midhula Farm Hut Seal"
                     fill

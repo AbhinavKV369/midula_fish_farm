@@ -1,6 +1,6 @@
 'use client'
 
-import Image from 'next/image'
+import SmartImage from '@/components/ui/SmartImage'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { ArrowLeft, ArrowRight, Check, ChevronLeft, ChevronRight, MousePointerClick } from 'lucide-react'
 import SectionHeading from '@/components/ui/SectionHeading'
@@ -132,12 +132,12 @@ export default function BreedingJourney() {
                     )}
                   >
                     <div className="relative w-full h-full rounded-full overflow-hidden bg-forest-950">
-                      <Image
+                      <SmartImage
                         src={stage.image}
                         alt={stage.title}
                         fill
                         sizes="96px"
-                        className="object-cover transition-transform duration-500 group-hover:scale-110"
+                        className="object-cover transition-all duration-500 group-hover:scale-110"
                       />
                     </div>
                     <span
@@ -192,13 +192,13 @@ export default function BreedingJourney() {
         >
           {/* Image Half with Direct On-Photo Prev/Next Buttons */}
           <div className="lg:col-span-5 relative min-h-[280px] sm:min-h-[340px] lg:min-h-[380px] bg-forest-950 overflow-hidden">
-            <Image
+            <SmartImage
               key={activeStage.step}
               src={activeStage.image}
               alt={activeStage.title}
               fill
               sizes="(max-width: 1024px) 100vw, 42vw"
-              className="object-cover object-center transition-opacity duration-300"
+              className="object-cover object-center"
             />
             <div
               aria-hidden="true"

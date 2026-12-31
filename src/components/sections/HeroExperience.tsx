@@ -117,9 +117,27 @@ export default function HeroExperience() {
     return () => ctx.revert()
   }, [])
 
-  // Priority Wave Preloader (Anchor frames first, then all 120 frames in background)
+  // Network-Aware Priority Preloader:
+  // Never starves page images on slow networks (3G/2G/saveData).
   useEffect(() => {
     let cancelled = false
+    let timerId: number | undefined
+
+    const conn = (
+      navigator as Navigator & {
+        connection?: { saveData?: boolean; effectiveType?: string }
+      }
+    ).connection
+    const isSlowOrSaveData =
+      Boolean(conn?.saveData) ||
+      ['slow-2g', '2g', '3g'].includes(conn?.effectiveType ?? '')
+    const isDesktop = window.matchMedia('(min-width: 1024px)').matches
+
+    // Always stop here on mobile (native video handles playback) or slow networks (poster stays crisp)
+    if (!isDesktop || isSlowOrSaveData) {
+      return
+    }
+
     const order: number[] = []
     const added = new Set<number>()
     const add = (i: number) => {
@@ -135,7 +153,7 @@ export default function HeroExperience() {
     for (let i = 0; i < TOTAL_FRAMES; i++) add(i)
 
     let cursor = 0
-    const concurrency = 12
+    const concurrency = 3
 
     const pump = () => {
       if (cancelled) return
@@ -152,13 +170,25 @@ export default function HeroExperience() {
         }
       }
       if (cursor < order.length) {
-        window.setTimeout(pump, 25)
+        timerId = window.setTimeout(pump, 120)
       }
     }
 
-    pump()
+    const startAfterLoad = () => {
+      if (cancelled) return
+      timerId = window.setTimeout(pump, 600)
+    }
+
+    if (document.readyState === 'complete') {
+      startAfterLoad()
+    } else {
+      window.addEventListener('load', startAfterLoad, { once: true })
+    }
+
     return () => {
       cancelled = true
+      if (timerId) window.clearTimeout(timerId)
+      window.removeEventListener('load', startAfterLoad)
     }
   }, [drawFrame])
 
@@ -262,6 +292,18 @@ export default function HeroExperience() {
         {/* ============================================================== */}
         {/* TRUE FULL-SCREEN 20S UNDERWATER VIDEO / CANVAS BACKGROUND     */}
         {/* ============================================================== */}
+        {/* Instant Hero Poster Backdrop (shows sharp frame immediately on slow networks) */}
+        <Image
+          src="/images/hero/hero-poster.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          quality={80}
+          aria-hidden="true"
+          className="object-cover object-[48%_center] pointer-events-none contrast-[1.04] saturate-[1.08]"
+        />
+
         {/* Desktop: 60fps Full-Screen Sharp Canvas Sequence */}
         <canvas
           ref={canvasRef}

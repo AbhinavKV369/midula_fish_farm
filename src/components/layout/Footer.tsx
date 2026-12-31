@@ -157,6 +157,7 @@ export default function Footer() {
             <form onSubmit={handleQuickEnquiry} className="flex flex-col gap-2.5">
               <input
                 type="text"
+                maxLength={140}
                 value={cityOrVariety}
                 onChange={(e) => setCityOrVariety(e.target.value)}
                 placeholder="e.g. Guppies &amp; Shrimp · Hyderabad"

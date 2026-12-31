@@ -1,6 +1,6 @@
 'use client'
 
-import Image from 'next/image'
+import SmartImage from '@/components/ui/SmartImage'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { ChevronLeft, ChevronRight, Maximize2, MessageCircle, X } from 'lucide-react'
 import SectionHeading from '@/components/ui/SectionHeading'
@@ -156,12 +156,12 @@ export default function FarmGallery() {
                   tall ? 'aspect-[4/4.6] sm:aspect-[4/4.4]' : 'aspect-[4/3.6] sm:aspect-[4/4.4]'
                 )}
               >
-                <Image
+                <SmartImage
                   src={item.image}
                   alt={item.title}
                   fill
                   sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 31vw"
-                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-108"
+                  className="object-cover transition-all duration-700 ease-out group-hover:scale-108"
                 />
                 <div
                   aria-hidden="true"
@@ -265,7 +265,8 @@ export default function FarmGallery() {
               </button>
 
               <div className="relative w-full h-full max-h-full max-w-full flex items-center justify-center">
-                <Image
+                <SmartImage
+                  key={activeItem.id}
                   src={activeItem.image}
                   alt={activeItem.title}
                   fill

@@ -1,6 +1,6 @@
 'use client'
 
-import Image from 'next/image'
+import SmartImage from '@/components/ui/SmartImage'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
   Droplets,
@@ -198,7 +198,8 @@ export default function OurFishSection() {
 
             {/* Responsive Image Banner */}
             <div className="relative h-48 sm:h-64 md:h-full md:col-span-5 bg-forest-950 shrink-0">
-              <Image
+              <SmartImage
+                key={activeFish.id}
                 src={activeFish.image}
                 alt={activeFish.name}
                 fill

@@ -1,6 +1,6 @@
 'use client'
 
-import Image from 'next/image'
+import SmartImage from '@/components/ui/SmartImage'
 import { ArrowUpRight } from 'lucide-react'
 import { FishSpecies } from '@/data/fish'
 
@@ -18,12 +18,12 @@ export default function FishCard({ fish, onSelect }: FishCardProps) {
     >
       {/* Portrait Container */}
       <div className="relative aspect-[4/4.3] w-full overflow-hidden bg-forest-950">
-        <Image
+        <SmartImage
           src={fish.image}
           alt={fish.name}
           fill
           sizes="(max-width: 640px) 88vw, (max-width: 1024px) 45vw, 24vw"
-          className="object-cover transition-transform duration-700 ease-out group-hover:scale-108"
+          className="object-cover transition-all duration-700 ease-out group-hover:scale-108"
         />
 
         <div
