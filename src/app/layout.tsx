@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Saira_Condensed } from 'next/font/google'
 import SiteLoader from '@/components/ui/SiteLoader'
+import SmoothScroll from '@/components/ui/SmoothScroll'
 import { FARM_INFO } from '@/data/farm'
 import './globals.css'
 
@@ -111,6 +112,7 @@ export default function RootLayout({
       </head>
       <body className="font-sans antialiased bg-cream-50 text-ink-900">
         <SiteLoader />
+        <SmoothScroll />
         {children}
       </body>
     </html>
