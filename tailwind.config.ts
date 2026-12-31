@@ -47,9 +47,9 @@ const config: Config = {
         },
       },
       fontFamily: {
-        serif: ['var(--font-saira)', 'system-ui', 'sans-serif'],
-        sans: ['var(--font-saira)', 'system-ui', 'sans-serif'],
-        mono: ['var(--font-saira)', 'system-ui', 'sans-serif'],
+        serif: ['var(--font-saira-condensed)', 'system-ui', 'sans-serif'],
+        sans: ['var(--font-saira-condensed)', 'system-ui', 'sans-serif'],
+        mono: ['var(--font-saira-condensed)', 'system-ui', 'sans-serif'],
       },
       backgroundImage: {
         underwater: 'radial-gradient(circle at 75% 35%, #124E3C 0%, #07261C 52%, #041812 100%)',
