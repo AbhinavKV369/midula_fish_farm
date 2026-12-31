@@ -8,7 +8,7 @@ Official website for **Midhula Farm Hut** — ornamental and edible fish breeder
 - **Styling:** Tailwind CSS 3.4
 - **Animation:** GSAP 3 + ScrollTrigger (with `prefers-reduced-motion` support)
 - **Icons:** Lucide React
-- **Fonts:** `Saira Condensed` via `next/font/google`
+- **Fonts:** `Outfit` via `next/font/google`
 
 ## Prerequisites
 - Node.js `18.17+` (recommended `20 LTS`)

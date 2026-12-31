@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Saira_Condensed } from 'next/font/google'
+import { Outfit } from 'next/font/google'
 import SiteLoader from '@/components/ui/SiteLoader'
 import SmoothScroll from '@/components/ui/SmoothScroll'
 import { FARM_INFO } from '@/data/farm'
@@ -7,10 +7,10 @@ import './globals.css'
 
 const SITE_URL = 'https://midhula-fish-farm.vercel.app'
 
-const sairaCondensed = Saira_Condensed({
+const outfit = Outfit({
   subsets: ['latin'],
   weight: ['300', '400', '500', '600', '700', '800'],
-  variable: '--font-saira-condensed',
+  variable: '--font-outfit',
   display: 'swap',
 })
 
@@ -101,7 +101,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className={sairaCondensed.variable}>
+    <html lang="en" className={outfit.variable}>
       <head>
         <script
           type="application/ld+json"
