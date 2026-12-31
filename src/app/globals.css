@@ -13,16 +13,16 @@
     font-size: 16px;
   }
 
-  /* Smooth scaling for 125%–150% scaled laptops (e.g. 1920x1080 @ 150% = 1280px CSS width) */
+  /* Balanced readable zoom for 125%–150% scaled laptops (e.g. 1920x1080 @ 150% = 1280px CSS width) */
   @media (min-width: 1024px) and (max-width: 1536px) {
     html {
-      font-size: 14.5px;
+      font-size: 15.5px;
     }
   }
 
   @media (min-width: 1537px) {
     html {
-      font-size: 16px;
+      font-size: 16.5px;
     }
   }
 

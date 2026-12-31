@@ -347,7 +347,7 @@ export default function HeroExperience() {
         {/* ============================================================== */}
         {/* HERO CONTENT: Strictly Aligned Left Editorial Column           */}
         {/* ============================================================== */}
-        <div className="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-24 pb-10 sm:pb-12 min-h-[100svh] flex flex-col justify-center">
+        <div className="relative z-10 max-w-[1440px] mx-auto w-full px-5 sm:px-8 lg:px-10 pt-20 sm:pt-24 pb-10 sm:pb-12 min-h-[100svh] flex flex-col justify-center">
           <div ref={contentRef} className="max-w-2xl lg:max-w-3xl">
             {/* Official Brand & Location Pill */}
             <div className="hero-stagger inline-flex items-center gap-2.5 rounded-full bg-[#07261C]/90 border border-lime-400/40 pl-1.5 pr-4 py-1 backdrop-blur-md shadow-lg mb-5">
